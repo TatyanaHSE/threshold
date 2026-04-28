@@ -1,0 +1,29 @@
+{{ block title }}
+Результаты раунда {{ player.round_number }} из {{ C.NUM_ROUNDS }}
+{{ endblock }}
+
+{{ block content }}
+
+<p><b>Благо создано?</b>
+{% if public_good %}Да, порог достигнут{% else %}Нет, порог не достигнут{% endif %}
+</p>
+
+{% if treatment == "AggregateInfo" %}
+  <p><b>Решение о вкладе приняло {{ total_contrib }} участников из {{ n_players }}</b></p>
+  <p><b>Суммарный вклад в группе:</b> {{ total_contrib }}</p>
+
+  {% if player.round_number == 1 %}
+    <p><b>Бонус за ожидание:</b>
+      {% if belief_correct %}
+        +{{ belief_bonus_earned }} (угадали)
+      {% else %}
+        0 (не угадали)
+      {% endif %}
+    </p>
+  {% endif %}
+{% endif %}
+
+<p><b>Ваш выигрыш за раунд:</b> {{ payoff }}</p>
+
+{{ next_button }}
+{{ endblock }}

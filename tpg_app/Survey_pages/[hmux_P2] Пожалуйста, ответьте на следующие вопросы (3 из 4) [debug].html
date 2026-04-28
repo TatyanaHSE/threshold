@@ -1,0 +1,474 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+    
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/static/bootstrap5/css/bootstrap.min.css">
+        <link rel="stylesheet" href="/static/otree/css/theme2.css">
+        
+        <script src="/static/otree/js/jquery-3.2.1.min.js"></script>
+    
+    
+<meta name="tab-title-debug-info" content="1w6y/P4">
+
+
+    
+    
+    
+    
+    <script src="/static/otree/js/reconnecting-websocket-iife.min.js"></script>
+    <script>let isDebug = "1";</script>
+    <script src="/static/otree/js/common_user_facing.js"></script>
+    
+    
+</head>
+<body>
+
+    
+    <script>
+    // Shows alert if it exists (for errors after debug_info loads).
+    // Also sets flag which debug_info checks (for errors before it loads).
+    function _showJsErrorAlert() {
+        window._hasJsErrors = true;
+        var el = document.getElementById('_js-errors-alert');
+        if (el) el.style.display = 'block';
+    }
+    window.addEventListener('error', _showJsErrorAlert);
+    window.addEventListener('unhandledrejection', _showJsErrorAlert);
+    </script>
+    
+    <script>var js_vars = {};</script>
+    
+    <div class="otree-body container">
+        <h2 class="otree-title page-header" id="_otree-title">
+Пожалуйста, ответьте на следующие вопросы (3 из 4) </h2>
+        
+    
+        
+        
+        <form class="otree-form"
+              role="form" id="form" autocomplete="off" method="post"
+              
+        >
+            <script src="/static/otree/js/formInputs.js"></script>
+            <div class="otree-content">
+<!-- (((((((((((((((((((((((((((((((((((((((((((((((((((((((( CONTENT BLOCK -->
+              
+
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_satis">Учитывая все обстоятельства, насколько Вы удовлетворены вашей жизнью в целом в эти дни? Для ответа выберите значение на шкале от 0 до 10, где 0 означает «совершенно не удовлетворен», а 10 - «полностью удовлетворен»)</label>
+        <div class="controls">
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-0" name="satis" required value="0">
+                <label for="id_satis-0" class="form-check-label">0</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-1" name="satis" required value="1">
+                <label for="id_satis-1" class="form-check-label">1</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-2" name="satis" required value="2">
+                <label for="id_satis-2" class="form-check-label">2</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-3" name="satis" required value="3">
+                <label for="id_satis-3" class="form-check-label">3</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-4" name="satis" required value="4">
+                <label for="id_satis-4" class="form-check-label">4</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-5" name="satis" required value="5">
+                <label for="id_satis-5" class="form-check-label">5</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-6" name="satis" required value="6">
+                <label for="id_satis-6" class="form-check-label">6</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-7" name="satis" required value="7">
+                <label for="id_satis-7" class="form-check-label">7</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-8" name="satis" required value="8">
+                <label for="id_satis-8" class="form-check-label">8</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_satis-9" name="satis" required value="9">
+                <label for="id_satis-9" class="form-check-label">9</label>
+            </div>
+            
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_happy">В целом я могу сказать, что я</label>
+        <div class="controls">
+            <div id="id_happy" required><div class="form-check"><input class="form-check-input" type="radio" id="id_happy-0" name="happy" required value="0"> <label for="id_happy-0">Несчастливый человек</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_happy-1" name="happy" required value="1"> <label for="id_happy-1">Счастливый человек</label></div></div>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_happy_relative">По сравнению с большинством окружающих вас людей, вы</label>
+        <div class="controls">
+            <div id="id_happy_relative" required><div class="form-check"><input class="form-check-input" type="radio" id="id_happy_relative-0" name="happy_relative" required value="1"> <label for="id_happy_relative-0">1 - Менее счастливы чем они</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_happy_relative-1" name="happy_relative" required value="2"> <label for="id_happy_relative-1">2</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_happy_relative-2" name="happy_relative" required value="3"> <label for="id_happy_relative-2">3</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_happy_relative-3" name="happy_relative" required value="4"> <label for="id_happy_relative-3">4 - В среднем так же счастлив, как и они</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_happy_relative-4" name="happy_relative" required value="5"> <label for="id_happy_relative-4">5</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_happy_relative-5" name="happy_relative" required value="6"> <label for="id_happy_relative-5">6</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_happy_relative-6" name="happy_relative" required value="7"> <label for="id_happy_relative-6">7 - Более счастлив чем они</label></div></div>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_risk_attitude">Как вы в целом относитесь к риску? Выберите ответ на шкале от 0 до 10, где 0 — «Всегда избегаю риска», 10 — «Всегда готов(а) рискнуть»)</label>
+        <div class="controls">
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-0" name="risk_attitude" required value="0">
+                <label for="id_risk_attitude-0" class="form-check-label">0</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-1" name="risk_attitude" required value="1">
+                <label for="id_risk_attitude-1" class="form-check-label">1</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-2" name="risk_attitude" required value="2">
+                <label for="id_risk_attitude-2" class="form-check-label">2</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-3" name="risk_attitude" required value="3">
+                <label for="id_risk_attitude-3" class="form-check-label">3</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-4" name="risk_attitude" required value="4">
+                <label for="id_risk_attitude-4" class="form-check-label">4</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-5" name="risk_attitude" required value="5">
+                <label for="id_risk_attitude-5" class="form-check-label">5</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-6" name="risk_attitude" required value="6">
+                <label for="id_risk_attitude-6" class="form-check-label">6</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-7" name="risk_attitude" required value="7">
+                <label for="id_risk_attitude-7" class="form-check-label">7</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-8" name="risk_attitude" required value="8">
+                <label for="id_risk_attitude-8" class="form-check-label">8</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_risk_attitude-9" name="risk_attitude" required value="9">
+                <label for="id_risk_attitude-9" class="form-check-label">9</label>
+            </div>
+            
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_city_size">Сколько человек (приблизительно) проживало в том населенном пункте, где Вы жили в возрасте 16 лет?</label>
+        <div class="controls">
+            <input type="text" class="form-control" id="id_city_size" name="city_size" required value="">
+        </div>
+    
+    
+    
+</div>
+
+    
+
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_religion">Какую религию Вы исповедуете?</label>
+        <div class="controls">
+            <select class="form-select" id="id_religion" name="religion" required><option value="">--------</option><option value="0">Никакую, я атеист(ка)</option><option value="1">Ислам</option><option value="2">Православие</option><option value="3">Католицизм</option><option value="4">Протестантизм</option><option value="5">Тенгрианство</option><option value="6">Другая (какая именно?)</option></select>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_religion_other">Уточните какую именно</label>
+        <div class="controls">
+            <input type="text" class="form-control" id="id_religion_other" name="religion_other" value="">
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_religion_service">Как часто Вы посещаете храм?</label>
+        <div class="controls">
+            <div id="id_religion_service"><div class="form-check"><input class="form-check-input" type="radio" id="id_religion_service-0" name="religion_service" value="0"> <label for="id_religion_service-0">Вообще не бываю</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_religion_service-1" name="religion_service" value="1"> <label for="id_religion_service-1">1 раз в месяц или реже</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_religion_service-2" name="religion_service" value="2"> <label for="id_religion_service-2">2-3 раза в месяц</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_religion_service-3" name="religion_service" value="3"> <label for="id_religion_service-3">4 раза в месяц или чаще</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_religion_service-4" name="religion_service" value="4"> <label for="id_religion_service-4">Без ответа, я атеист</label></div></div>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_help_others">Как Вы относитесь к утверждению "Люди, обладающие большими ресурсами, должны больше жертвовать на благо общества"? <br> Выберите ответ на шкале от 0 до 10, где 0 — «Совершенно не согласен(на)», 10 — «Полностью согласен(на)»)</label>
+        <div class="controls">
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-0" name="help_others" required value="0">
+                <label for="id_help_others-0" class="form-check-label">0</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-1" name="help_others" required value="1">
+                <label for="id_help_others-1" class="form-check-label">1</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-2" name="help_others" required value="2">
+                <label for="id_help_others-2" class="form-check-label">2</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-3" name="help_others" required value="3">
+                <label for="id_help_others-3" class="form-check-label">3</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-4" name="help_others" required value="4">
+                <label for="id_help_others-4" class="form-check-label">4</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-5" name="help_others" required value="5">
+                <label for="id_help_others-5" class="form-check-label">5</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-6" name="help_others" required value="6">
+                <label for="id_help_others-6" class="form-check-label">6</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-7" name="help_others" required value="7">
+                <label for="id_help_others-7" class="form-check-label">7</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-8" name="help_others" required value="8">
+                <label for="id_help_others-8" class="form-check-label">8</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_help_others-9" name="help_others" required value="9">
+                <label for="id_help_others-9" class="form-check-label">9</label>
+            </div>
+            
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_general_trust">Как вы думаете, можно ли доверять большинству людей, или в отношениях с людьми осторожность никогда не повредит? <br>  0 — «Нужно быть максимально осторожным», 1 — «Большинству людей можно полностью доверять»</label>
+        <div class="controls">
+            <div id="id_general_trust" required><div class="form-check"><input class="form-check-input" type="radio" id="id_general_trust-0" name="general_trust" required value="True"> <label for="id_general_trust-0">Да</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_general_trust-1" name="general_trust" required value="False"> <label for="id_general_trust-1">Нет</label></div></div>
+        </div>
+    
+    
+    
+</div>
+
+
+        <p>
+            <button class="otree-btn-next btn btn-primary">Далее</button>
+        </p>
+        
+
+
+<!-- )))))))))))))))))))))))))))))))))))))))))))))))))))))))) END OF CONTENT BLOCK -->
+            </div>
+            
+                <div class="powered-by-otree">
+                    <span>На базе <a href="https://www.otree.org/" target="_blank" class="link-secondary">oTree</a></span>
+                </div>
+            
+        </form>
+        
+        <br/>
+    </div>
+    
+    
+    
+
+
+    
+        <br>
+        
+<br/>
+<br/>
+<br/>
+
+
+<div class="container">
+<div class="card debug-info"> 
+    <h5 class="card-header">Debug info</h5>
+    <p id="_js-errors-alert" class="text-danger m-3" style="display:none;">
+        JavaScript errors occurred. Check your browser console.
+    </p>
+    <script>
+    if (window._hasJsErrors) document.getElementById('_js-errors-alert').style.display = 'block';
+    </script>
+
+    
+
+
+    <p class="card-body" id="_restart-link">
+    <a href="/join/kamevoki">
+        Restart as new participant
+    </a>
+</p>
+<script>
+if (window.self !== window.top) document.getElementById('_restart-link').style.display = 'none';
+</script>
+
+
+  
+      <div class="card-body">
+          <h6 class="card-title">Basic info</h6>
+          <div class="scrollable">
+              <table class="table table-hover table-debug">
+                  
+                      <tr>
+                          <td class="debug-var-name">ID in group</td>
+                          <td class="debug-var-value">
+                              <code>4</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Group</td>
+                          <td class="debug-var-value">
+                              <code>5</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Round number</td>
+                          <td class="debug-var-value">
+                              <code>5</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Participant</td>
+                          <td class="debug-var-value">
+                              <code>P4</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Participant label</td>
+                          <td class="debug-var-value">
+                              <code></code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Session code</td>
+                          <td class="debug-var-value">
+                              <code>1w6ygxmx</code>
+                          </td>
+                      </tr>
+                  
+              </table>
+          </div>
+      </div>
+  
+
+</div>
+</div>
+    
+
+
+
+
+    
+  <script src="/static/otree/js/internet-explorer.js"></script>
+    
+    <script src="/static/bootstrap5/js/bootstrap.bundle.min.js"></script>
+    
+
+
+    <script id="websocket-redirect" src="/static/otree/js/page-websocket-redirect.js"
+            data-socket-url="/auto_advance?participant_code=vwlql752&page_index=78"
+            data-is-debug="1"
+    ></script>
+    
+    <script src="/static/otree/js/back_button.js"></script>
+    
+
+
+  
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

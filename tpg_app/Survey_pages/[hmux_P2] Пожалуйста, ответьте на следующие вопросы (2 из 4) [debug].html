@@ -1,0 +1,621 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+    
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/static/bootstrap5/css/bootstrap.min.css">
+        <link rel="stylesheet" href="/static/otree/css/theme2.css">
+        
+        <script src="/static/otree/js/jquery-3.2.1.min.js"></script>
+    
+    
+<meta name="tab-title-debug-info" content="hmux/P2">
+
+
+    
+    
+    
+    
+    <script src="/static/otree/js/reconnecting-websocket-iife.min.js"></script>
+    <script>let isDebug = "1";</script>
+    <script src="/static/otree/js/common_user_facing.js"></script>
+    
+    
+</head>
+<body>
+
+    
+    <script>
+    // Shows alert if it exists (for errors after debug_info loads).
+    // Also sets flag which debug_info checks (for errors before it loads).
+    function _showJsErrorAlert() {
+        window._hasJsErrors = true;
+        var el = document.getElementById('_js-errors-alert');
+        if (el) el.style.display = 'block';
+    }
+    window.addEventListener('error', _showJsErrorAlert);
+    window.addEventListener('unhandledrejection', _showJsErrorAlert);
+    </script>
+    
+    <script>var js_vars = {};</script>
+    
+    <div class="otree-body container">
+        <h2 class="otree-title page-header" id="_otree-title">
+Пожалуйста, ответьте на следующие вопросы (2 из 4) </h2>
+        
+    
+        
+        
+        <form class="otree-form"
+              role="form" id="form" autocomplete="off" method="post"
+              
+        >
+            <script src="/static/otree/js/formInputs.js"></script>
+            <div class="otree-content">
+<!-- (((((((((((((((((((((((((((((((((((((((((((((((((((((((( CONTENT BLOCK -->
+              
+
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_similar_trust">Людям, с которыми у Вас много общего, Вы доверяете больше, чем всем остальным, меньше чем остальным или же одинаково?</label>
+        <div class="controls">
+            <div id="id_similar_trust" required><div class="form-check"><input class="form-check-input" type="radio" id="id_similar_trust-0" name="similar_trust" required value="1"> <label for="id_similar_trust-0">Безусловно больше</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_similar_trust-1" name="similar_trust" required value="2"> <label for="id_similar_trust-1">Скорее больше</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_similar_trust-2" name="similar_trust" required value="3"> <label for="id_similar_trust-2">Одинаково</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_similar_trust-3" name="similar_trust" required value="4"> <label for="id_similar_trust-3">Скорее меньше</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_similar_trust-4" name="similar_trust" required value="5"> <label for="id_similar_trust-4">Безусловно меньше</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_similar_trust-5" name="similar_trust" required value="6"> <label for="id_similar_trust-5">Затрудняюсь ответить</label></div></div>
+        </div>
+    
+    
+    
+</div>
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_trustful">Можете ли Вы сказать о себе, что Вы доверчивый человек?</label>
+        <div class="controls">
+            <div id="id_trustful" required><div class="form-check"><input class="form-check-input" type="radio" id="id_trustful-0" name="trustful" required value="1"> <label for="id_trustful-0">Вы доверчивы</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_trustful-1" name="trustful" required value="2"> <label for="id_trustful-1">Вы скорее доверчивы чем нет</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_trustful-2" name="trustful" required value="3"> <label for="id_trustful-2">Вы бываете и доверчивы и недоверчивы</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_trustful-3" name="trustful" required value="4"> <label for="id_trustful-3">Вы скорее недоверчивы</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_trustful-4" name="trustful" required value="5"> <label for="id_trustful-4">Вы недоверчивы</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_trustful-5" name="trustful" required value="6"> <label for="id_trustful-5">Затрудняюсь ответить</label></div></div>
+        </div>
+    
+    
+    
+</div>
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_ready_help">Готовы ли Вы тратить свои ресурсы на благое дело, даже если не рассчитываете ничего получить взамен?</label>
+        <div class="controls">
+            <div id="id_ready_help" required><div class="form-check"><input class="form-check-input" type="radio" id="id_ready_help-0" name="ready_help" required value="1"> <label for="id_ready_help-0">Да</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_ready_help-1" name="ready_help" required value="2"> <label for="id_ready_help-1">Скорее да чем нет</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_ready_help-2" name="ready_help" required value="3"> <label for="id_ready_help-2">Скорее нет чем да</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_ready_help-3" name="ready_help" required value="4"> <label for="id_ready_help-3">Нет</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_ready_help-4" name="ready_help" required value="5"> <label for="id_ready_help-4">Затрудняюсь ответить</label></div></div>
+        </div>
+    
+    
+    
+</div>
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_freedom">Некоторые люди чувствуют, что они обладают полной свободой выбора и контролируют свою жизнь, в то время как другие люди чувствуют, что то, что они делают, не имеет реального влияния на происходящее с ними.До какой степени эти характеристики применимы к Вам и Вашей жизни?  Выберите наиболее подходящий вариант на шкале, где0 означает "У меня нет свободы выбора", а 10 означает "У меня полная свобода выбора"</label>
+        <div class="controls">
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-0" name="freedom" required value="0">
+                <label for="id_freedom-0" class="form-check-label">0</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-1" name="freedom" required value="1">
+                <label for="id_freedom-1" class="form-check-label">1</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-2" name="freedom" required value="2">
+                <label for="id_freedom-2" class="form-check-label">2</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-3" name="freedom" required value="3">
+                <label for="id_freedom-3" class="form-check-label">3</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-4" name="freedom" required value="4">
+                <label for="id_freedom-4" class="form-check-label">4</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-5" name="freedom" required value="5">
+                <label for="id_freedom-5" class="form-check-label">5</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-6" name="freedom" required value="6">
+                <label for="id_freedom-6" class="form-check-label">6</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-7" name="freedom" required value="7">
+                <label for="id_freedom-7" class="form-check-label">7</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-8" name="freedom" required value="8">
+                <label for="id_freedom-8" class="form-check-label">8</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_freedom-9" name="freedom" required value="9">
+                <label for="id_freedom-9" class="form-check-label">9</label>
+            </div>
+            
+        </div>
+    
+    
+    
+</div>
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_competition">Как Вы думаете, конкуренция - это зло или благо? Выберите значение на шкале от 0 до 10, где 0 означает, что «конкуренция вредна,поскольку она побуждает у людей худшие качества», а 10 означает, что «конкуренция - это благо, поскольку она побуждает людей лучше трудиться»</label>
+        <div class="controls">
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-0" name="competition" required value="0">
+                <label for="id_competition-0" class="form-check-label">0</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-1" name="competition" required value="1">
+                <label for="id_competition-1" class="form-check-label">1</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-2" name="competition" required value="2">
+                <label for="id_competition-2" class="form-check-label">2</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-3" name="competition" required value="3">
+                <label for="id_competition-3" class="form-check-label">3</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-4" name="competition" required value="4">
+                <label for="id_competition-4" class="form-check-label">4</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-5" name="competition" required value="5">
+                <label for="id_competition-5" class="form-check-label">5</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-6" name="competition" required value="6">
+                <label for="id_competition-6" class="form-check-label">6</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-7" name="competition" required value="7">
+                <label for="id_competition-7" class="form-check-label">7</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-8" name="competition" required value="8">
+                <label for="id_competition-8" class="form-check-label">8</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_competition-9" name="competition" required value="9">
+                <label for="id_competition-9" class="form-check-label">9</label>
+            </div>
+            
+        </div>
+    
+    
+    
+</div>
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_fairness_general">Как Вы думаете, могут ли люди в современном обществе разбогатеть только за счет других людей, или уровень благосостояния может вырасти у всех?Выберите значение на шкале от 0 до 10, где 0 означает, что «люди могут разбогатеть только за счет других», а 10 означает, что «благосостояние может вырасти у всех»</label>
+        <div class="controls">
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-0" name="fairness_general" required value="0">
+                <label for="id_fairness_general-0" class="form-check-label">0</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-1" name="fairness_general" required value="1">
+                <label for="id_fairness_general-1" class="form-check-label">1</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-2" name="fairness_general" required value="2">
+                <label for="id_fairness_general-2" class="form-check-label">2</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-3" name="fairness_general" required value="3">
+                <label for="id_fairness_general-3" class="form-check-label">3</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-4" name="fairness_general" required value="4">
+                <label for="id_fairness_general-4" class="form-check-label">4</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-5" name="fairness_general" required value="5">
+                <label for="id_fairness_general-5" class="form-check-label">5</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-6" name="fairness_general" required value="6">
+                <label for="id_fairness_general-6" class="form-check-label">6</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-7" name="fairness_general" required value="7">
+                <label for="id_fairness_general-7" class="form-check-label">7</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-8" name="fairness_general" required value="8">
+                <label for="id_fairness_general-8" class="form-check-label">8</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_fairness_general-9" name="fairness_general" required value="9">
+                <label for="id_fairness_general-9" class="form-check-label">9</label>
+            </div>
+            
+        </div>
+    
+    
+    
+</div>
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_positive_reciprocity">"Когда кто-либо мне помогает я стараюсь ответить тем же."  Справедливо ли это суждение в отношении Вас?Выберите значение на шкале от 0 до 10, где 0 означает, что Вы «совершенно не готовы так поступать», а 10 означает, что Вы «готовы поступать именно так»</label>
+        <div class="controls">
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-0" name="positive_reciprocity" required value="0">
+                <label for="id_positive_reciprocity-0" class="form-check-label">0</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-1" name="positive_reciprocity" required value="1">
+                <label for="id_positive_reciprocity-1" class="form-check-label">1</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-2" name="positive_reciprocity" required value="2">
+                <label for="id_positive_reciprocity-2" class="form-check-label">2</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-3" name="positive_reciprocity" required value="3">
+                <label for="id_positive_reciprocity-3" class="form-check-label">3</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-4" name="positive_reciprocity" required value="4">
+                <label for="id_positive_reciprocity-4" class="form-check-label">4</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-5" name="positive_reciprocity" required value="5">
+                <label for="id_positive_reciprocity-5" class="form-check-label">5</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-6" name="positive_reciprocity" required value="6">
+                <label for="id_positive_reciprocity-6" class="form-check-label">6</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-7" name="positive_reciprocity" required value="7">
+                <label for="id_positive_reciprocity-7" class="form-check-label">7</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-8" name="positive_reciprocity" required value="8">
+                <label for="id_positive_reciprocity-8" class="form-check-label">8</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_positive_reciprocity-9" name="positive_reciprocity" required value="9">
+                <label for="id_positive_reciprocity-9" class="form-check-label">9</label>
+            </div>
+            
+        </div>
+    
+    
+    
+</div>
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_negative_reciprocity">"Если со мной поступили несправедливо, я отомщу при первом же удобном случае,даже если это дорого мне обойдется."  Справедливо ли это суждение в отношении Вас?Выберите значение на шкале от 0 до 10, где 0 означает, что Вы «совершенно не готовытак поступать», а 10 означает, что Вы «готовы поступать именно так»</label>
+        <div class="controls">
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-0" name="negative_reciprocity" required value="0">
+                <label for="id_negative_reciprocity-0" class="form-check-label">0</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-1" name="negative_reciprocity" required value="1">
+                <label for="id_negative_reciprocity-1" class="form-check-label">1</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-2" name="negative_reciprocity" required value="2">
+                <label for="id_negative_reciprocity-2" class="form-check-label">2</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-3" name="negative_reciprocity" required value="3">
+                <label for="id_negative_reciprocity-3" class="form-check-label">3</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-4" name="negative_reciprocity" required value="4">
+                <label for="id_negative_reciprocity-4" class="form-check-label">4</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-5" name="negative_reciprocity" required value="5">
+                <label for="id_negative_reciprocity-5" class="form-check-label">5</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-6" name="negative_reciprocity" required value="6">
+                <label for="id_negative_reciprocity-6" class="form-check-label">6</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-7" name="negative_reciprocity" required value="7">
+                <label for="id_negative_reciprocity-7" class="form-check-label">7</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-8" name="negative_reciprocity" required value="8">
+                <label for="id_negative_reciprocity-8" class="form-check-label">8</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_negative_reciprocity-9" name="negative_reciprocity" required value="9">
+                <label for="id_negative_reciprocity-9" class="form-check-label">9</label>
+            </div>
+            
+        </div>
+    
+    
+    
+</div>
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_abuse_you">Как Вы думаете, если представится возможность, большинство людей попытались бы использовать вас в своих интересах, или вели бы себя порядочно?Для ответа выберите значение на шкале от 0 до 10, где 0 означает, что «люди обязательно попытаются вас использовать», а 10 означает, что «люди поведут себя порядочно»)</label>
+        <div class="controls">
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-0" name="abuse_you" required value="0">
+                <label for="id_abuse_you-0" class="form-check-label">0</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-1" name="abuse_you" required value="1">
+                <label for="id_abuse_you-1" class="form-check-label">1</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-2" name="abuse_you" required value="2">
+                <label for="id_abuse_you-2" class="form-check-label">2</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-3" name="abuse_you" required value="3">
+                <label for="id_abuse_you-3" class="form-check-label">3</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-4" name="abuse_you" required value="4">
+                <label for="id_abuse_you-4" class="form-check-label">4</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-5" name="abuse_you" required value="5">
+                <label for="id_abuse_you-5" class="form-check-label">5</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-6" name="abuse_you" required value="6">
+                <label for="id_abuse_you-6" class="form-check-label">6</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-7" name="abuse_you" required value="7">
+                <label for="id_abuse_you-7" class="form-check-label">7</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-8" name="abuse_you" required value="8">
+                <label for="id_abuse_you-8" class="form-check-label">8</label>
+            </div>
+            
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" id="id_abuse_you-9" name="abuse_you" required value="9">
+                <label for="id_abuse_you-9" class="form-check-label">9</label>
+            </div>
+            
+        </div>
+    
+    
+    
+</div>
+
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_more_agreement">Как Вы думаете, сегодня в нашей стране среди людей больше согласия, сплоченности или несогласия, разобщенности?</label>
+        <div class="controls">
+            <div id="id_more_agreement" required><div class="form-check"><input class="form-check-input" type="radio" id="id_more_agreement-0" name="more_agreement" required value="1"> <label for="id_more_agreement-0">Безусловно согласия, сплоченности</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_more_agreement-1" name="more_agreement" required value="2"> <label for="id_more_agreement-1">Скорее согласия, сплоченности</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_more_agreement-2" name="more_agreement" required value="3"> <label for="id_more_agreement-2">Скорее несогласия, разобщенности</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_more_agreement-3" name="more_agreement" required value="4"> <label for="id_more_agreement-3">Безусловно несогласия, разобщенности</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_more_agreement-4" name="more_agreement" required value="5"> <label for="id_more_agreement-4">Затрудняюсь ответить</label></div></div>
+        </div>
+    
+    
+    
+</div>
+
+
+        <p>
+            <button class="otree-btn-next btn btn-primary">Далее</button>
+        </p>
+        
+
+
+<!-- )))))))))))))))))))))))))))))))))))))))))))))))))))))))) END OF CONTENT BLOCK -->
+            </div>
+            
+                <div class="powered-by-otree">
+                    <span>На базе <a href="https://www.otree.org/" target="_blank" class="link-secondary">oTree</a></span>
+                </div>
+            
+        </form>
+        
+        <br/>
+    </div>
+    
+    
+    
+
+
+    
+        <br>
+        
+<br/>
+<br/>
+<br/>
+
+
+<div class="container">
+<div class="card debug-info"> 
+    <h5 class="card-header">Debug info</h5>
+    <p id="_js-errors-alert" class="text-danger m-3" style="display:none;">
+        JavaScript errors occurred. Check your browser console.
+    </p>
+    <script>
+    if (window._hasJsErrors) document.getElementById('_js-errors-alert').style.display = 'block';
+    </script>
+
+    
+
+
+    <p class="card-body" id="_restart-link">
+    <a href="/join/hiforadi">
+        Restart as new participant
+    </a>
+</p>
+<script>
+if (window.self !== window.top) document.getElementById('_restart-link').style.display = 'none';
+</script>
+
+
+  
+      <div class="card-body">
+          <h6 class="card-title">Basic info</h6>
+          <div class="scrollable">
+              <table class="table table-hover table-debug">
+                  
+                      <tr>
+                          <td class="debug-var-name">ID in group</td>
+                          <td class="debug-var-value">
+                              <code>2</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Group</td>
+                          <td class="debug-var-value">
+                              <code>5</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Round number</td>
+                          <td class="debug-var-value">
+                              <code>5</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Participant</td>
+                          <td class="debug-var-value">
+                              <code>P2</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Participant label</td>
+                          <td class="debug-var-value">
+                              <code></code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Session code</td>
+                          <td class="debug-var-value">
+                              <code>hmuxa6z0</code>
+                          </td>
+                      </tr>
+                  
+              </table>
+          </div>
+      </div>
+  
+
+</div>
+</div>
+    
+
+
+
+
+    
+  <script src="/static/otree/js/internet-explorer.js"></script>
+    
+    <script src="/static/bootstrap5/js/bootstrap.bundle.min.js"></script>
+    
+
+
+    <script id="websocket-redirect" src="/static/otree/js/page-websocket-redirect.js"
+            data-socket-url="/auto_advance?participant_code=8a7448sa&page_index=77"
+            data-is-debug="1"
+    ></script>
+    
+    <script src="/static/otree/js/back_button.js"></script>
+    
+
+
+  
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

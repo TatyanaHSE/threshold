@@ -1,0 +1,304 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+    
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/static/bootstrap5/css/bootstrap.min.css">
+        <link rel="stylesheet" href="/static/otree/css/theme2.css">
+        
+        <script src="/static/otree/js/jquery-3.2.1.min.js"></script>
+    
+    
+<meta name="tab-title-debug-info" content="hmux/P2">
+
+
+    
+    
+    
+    
+    <script src="/static/otree/js/reconnecting-websocket-iife.min.js"></script>
+    <script>let isDebug = "1";</script>
+    <script src="/static/otree/js/common_user_facing.js"></script>
+    
+    
+</head>
+<body>
+
+    
+    <script>
+    // Shows alert if it exists (for errors after debug_info loads).
+    // Also sets flag which debug_info checks (for errors before it loads).
+    function _showJsErrorAlert() {
+        window._hasJsErrors = true;
+        var el = document.getElementById('_js-errors-alert');
+        if (el) el.style.display = 'block';
+    }
+    window.addEventListener('error', _showJsErrorAlert);
+    window.addEventListener('unhandledrejection', _showJsErrorAlert);
+    </script>
+    
+    <script>var js_vars = {};</script>
+    
+    <div class="otree-body container">
+        <h2 class="otree-title page-header" id="_otree-title">
+Пожалуйста, ответьте на следующие вопросы (4 из 4)
+</h2>
+        
+    
+        
+        
+        <form class="otree-form"
+              role="form" id="form" autocomplete="off" method="post"
+              
+        >
+            <script src="/static/otree/js/formInputs.js"></script>
+            <div class="otree-content">
+<!-- (((((((((((((((((((((((((((((((((((((((((((((((((((((((( CONTENT BLOCK -->
+              
+<p></p>
+
+    <!-- This is how you insert the picture -->
+    <img src="/static/income.jpg" alt="Description" style="max-width: 100%; height: auto;">
+
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_income_pic">Следующий рисунок показывает уровень благосостояния людей в России, где 10 - это 10% самых богатых людей, а 1 - 10% самых бедных. Как Вы думаете, где Вы находитесь на этой шкале?</label>
+        <div class="controls">
+            <div id="id_income_pic" required><div class="form-check"><input class="form-check-input" type="radio" id="id_income_pic-0" name="income_pic" required value="1"> <label for="id_income_pic-0">1</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income_pic-1" name="income_pic" required value="2"> <label for="id_income_pic-1">2</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income_pic-2" name="income_pic" required value="3"> <label for="id_income_pic-2">3</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income_pic-3" name="income_pic" required value="4"> <label for="id_income_pic-3">4</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income_pic-4" name="income_pic" required value="5"> <label for="id_income_pic-4">5</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income_pic-5" name="income_pic" required value="6"> <label for="id_income_pic-5">6</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income_pic-6" name="income_pic" required value="7"> <label for="id_income_pic-6">7</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income_pic-7" name="income_pic" required value="8"> <label for="id_income_pic-7">8</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income_pic-8" name="income_pic" required value="9"> <label for="id_income_pic-8">9</label></div></div>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_year_of_birth">Укажите ваш год рождения</label>
+        <div class="controls">
+            <input type="number" class="form-control" inputmode="numeric" id="id_year_of_birth" max="2100" min="1900" name="year_of_birth" required value="">
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_gender">Укажите ваш пол</label>
+        <div class="controls">
+            <div id="id_gender" required><div class="form-check"><input class="form-check-input" type="radio" id="id_gender-0" name="gender" required value="Женский"> <label for="id_gender-0">Женский</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_gender-1" name="gender" required value="Мужской"> <label for="id_gender-1">Мужской</label></div></div>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_field_of_study">Если вы студент, выберите область обучения</label>
+        <div class="controls">
+            <div id="id_field_of_study" required><div class="form-check"><input class="form-check-input" type="radio" id="id_field_of_study-0" name="field_of_study" required value="Экономика, финансы, менеджмент, маркетинг"> <label for="id_field_of_study-0">Экономика, финансы, менеджмент, маркетинг</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_field_of_study-1" name="field_of_study" required value="Математика, компьютерное дело, инженерные наукиЕстественные науки"> <label for="id_field_of_study-1">Математика, компьютерное дело, инженерные наукиЕстественные науки</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_field_of_study-2" name="field_of_study" required value="Гуманитарные науки и право"> <label for="id_field_of_study-2">Гуманитарные науки и право</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_field_of_study-3" name="field_of_study" required value="Здравоохранение и медицинские науки"> <label for="id_field_of_study-3">Здравоохранение и медицинские науки</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_field_of_study-4" name="field_of_study" required value="Другая область"> <label for="id_field_of_study-4">Другая область</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_field_of_study-5" name="field_of_study" required value="Я не студент"> <label for="id_field_of_study-5">Я не студент</label></div></div>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_educ_level">Укажите Ваш текущий уровень образования</label>
+        <div class="controls">
+            <div id="id_educ_level" required><div class="form-check"><input class="form-check-input" type="radio" id="id_educ_level-0" name="educ_level" required value="1"> <label for="id_educ_level-0">Среднее или среднее специальное образование, не учусь</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_educ_level-1" name="educ_level" required value="2"> <label for="id_educ_level-1">Законченное среднее образование, студент(ка) бакалавриата</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_educ_level-2" name="educ_level" required value="3"> <label for="id_educ_level-2">Студент(ка) магистратуры</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_educ_level-3" name="educ_level" required value="4"> <label for="id_educ_level-3">Законченное высшее образование</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_educ_level-4" name="educ_level" required value="5"> <label for="id_educ_level-4">Два или более законченных высших образования и/или ученая степень</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_educ_level-5" name="educ_level" required value="6"> <label for="id_educ_level-5">Другое</label></div></div>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_elder_sibling">Сколько у вас старших братьев или сестер?</label>
+        <div class="controls">
+            <select class="form-select" id="id_elder_sibling" name="elder_sibling" required><option value="">--------</option><option value="1">0</option><option value="2">1</option><option value="3">2</option><option value="4">3</option><option value="5">4 или более</option></select>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_younger_sibling">Сколько у вас младших братьев или сестер?</label>
+        <div class="controls">
+            <select class="form-select" id="id_younger_sibling" name="younger_sibling" required><option value="">--------</option><option value="1">0</option><option value="2">1</option><option value="3">2</option><option value="4">3</option><option value="5">4 или более</option></select>
+        </div>
+    
+    
+    
+</div>
+    
+<div class="mb-3 _formfield">
+    
+        <label class="col-form-label" for="id_income">Какое высказывание наиболее точно описывает финансовое положение вашей семьи?</label>
+        <div class="controls">
+            <div id="id_income" required><div class="form-check"><input class="form-check-input" type="radio" id="id_income-0" name="income" required value="1"> <label for="id_income-0">Не хватает денег даже на еду</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income-1" name="income" required value="2"> <label for="id_income-1">Хватает на еду, но не хватает на покупку одежды и обуви</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income-2" name="income" required value="3"> <label for="id_income-2">Хватает на одежду и обувь, но не хватает на покупку мелкой бытовой техники</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income-3" name="income" required value="4"> <label for="id_income-3">Хватает денег на небольшие покупки, но покупка дорогих вещей (компьютера, стиральной машины, холодильника) требует накоплений или кредита</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income-4" name="income" required value="5"> <label for="id_income-4">Хватает денег на покупки для дома, но на покупку машины, дачи, квартиры необходимо копить или брать кредит</label></div><div class="form-check"><input class="form-check-input" type="radio" id="id_income-5" name="income" required value="6"> <label for="id_income-5">Можем позволить себе любые покупки без ограничений и кредитов</label></div></div>
+        </div>
+    
+    
+    
+</div>
+
+    
+        <p>
+            <button class="otree-btn-next btn btn-primary">Далее</button>
+        </p>
+        
+
+
+<!-- )))))))))))))))))))))))))))))))))))))))))))))))))))))))) END OF CONTENT BLOCK -->
+            </div>
+            
+                <div class="powered-by-otree">
+                    <span>На базе <a href="https://www.otree.org/" target="_blank" class="link-secondary">oTree</a></span>
+                </div>
+            
+        </form>
+        
+        <br/>
+    </div>
+    
+    
+    
+
+
+    
+        <br>
+        
+<br/>
+<br/>
+<br/>
+
+
+<div class="container">
+<div class="card debug-info"> 
+    <h5 class="card-header">Debug info</h5>
+    <p id="_js-errors-alert" class="text-danger m-3" style="display:none;">
+        JavaScript errors occurred. Check your browser console.
+    </p>
+    <script>
+    if (window._hasJsErrors) document.getElementById('_js-errors-alert').style.display = 'block';
+    </script>
+
+    
+
+
+    <p class="card-body" id="_restart-link">
+    <a href="/join/hiforadi">
+        Restart as new participant
+    </a>
+</p>
+<script>
+if (window.self !== window.top) document.getElementById('_restart-link').style.display = 'none';
+</script>
+
+
+  
+      <div class="card-body">
+          <h6 class="card-title">Basic info</h6>
+          <div class="scrollable">
+              <table class="table table-hover table-debug">
+                  
+                      <tr>
+                          <td class="debug-var-name">ID in group</td>
+                          <td class="debug-var-value">
+                              <code>2</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Group</td>
+                          <td class="debug-var-value">
+                              <code>5</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Round number</td>
+                          <td class="debug-var-value">
+                              <code>5</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Participant</td>
+                          <td class="debug-var-value">
+                              <code>P2</code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Participant label</td>
+                          <td class="debug-var-value">
+                              <code></code>
+                          </td>
+                      </tr>
+                  
+                      <tr>
+                          <td class="debug-var-name">Session code</td>
+                          <td class="debug-var-value">
+                              <code>hmuxa6z0</code>
+                          </td>
+                      </tr>
+                  
+              </table>
+          </div>
+      </div>
+  
+
+</div>
+</div>
+    
+
+
+
+
+    
+  <script src="/static/otree/js/internet-explorer.js"></script>
+    
+    <script src="/static/bootstrap5/js/bootstrap.bundle.min.js"></script>
+    
+
+
+    <script id="websocket-redirect" src="/static/otree/js/page-websocket-redirect.js"
+            data-socket-url="/auto_advance?participant_code=8a7448sa&page_index=79"
+            data-is-debug="1"
+    ></script>
+    
+    <script src="/static/otree/js/back_button.js"></script>
+    
+
+
+  
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

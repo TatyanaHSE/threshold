@@ -1,0 +1,170 @@
+{{ block title }}
+Вопросы по инструкциям
+{{ endblock }}
+
+{{ block content }}
+
+<style>
+  .correct-answer {
+    background: #e9f7ef;
+    border: 1px solid #b7e4c7;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  
+  .wrong-answer {
+    background: #fdecea;
+    border: 1px solid #e74c3c;
+    padding: 10px;
+    border-radius: 6px;
+    
+    .explanation {
+    margin-top: 6px;
+    font-size: 0.95em;
+    color: #555;
+}
+}
+
+</style>
+
+<p>
+Пожалуйста, ответьте на следующие вопросы. Чтобы вспомнить правила, можно нажать кнопку "Показать/скрыть инструкции" внизу.
+Если ответы неверны, вы сможете попробовать ещё раз.
+</p>
+
+<button type="button" onclick="toggleInstructions()">
+Показать / скрыть инструкции
+</button>
+
+<div id="instructions" style="display:none; margin-top:20px;">
+  {% include "tpg_app/InstructionsContent.html" %}
+</div>
+
+<hr>
+
+<div class="{% if attempts > 0 %}{% if 'cq1' in correct_fields %}correct-answer{% elif 'cq1' in wrong_fields %}wrong-answer{% endif %}{% endif %}">
+<p><b>1. Сколько игроков в вашей группе?</b></p>
+{{ formfield player.cq1 }}
+
+{% if show_solutions and 'cq1' in wrong_fields %}
+<div class="explanation">
+Правильный ответ: {{ n_players }}.  <br>
+Ваша группа состоит из {{ n_players }} игроков.
+</div>
+{% endif %}
+
+</div>
+
+<div class="{% if attempts > 0 %}{% if 'cq2' in correct_fields %}correct-answer{% elif 'cq2' in wrong_fields %}wrong-answer{% endif %}{% endif %}">
+<p><b>2. Какое минимальное число игроков должно внести вклад, чтобы группа получила выплату?</b></p>
+{{ formfield player.cq2 }}
+
+{% if show_solutions and 'cq2' in wrong_fields %}
+<div class="explanation">
+Правильный ответ: {{ threshold }}.  <br>
+Это минимальное число вкладов, при котором создаётся общественное благо.
+</div>
+{% endif %}
+
+</div>
+
+<div class="{% if attempts > 0 %}{% if 'cq3' in correct_fields %}correct-answer{% elif 'cq3' in wrong_fields %}wrong-answer{% endif %}{% endif %}">
+<p><b>3. Кто получает выплату, если порог достигнут?</b></p>
+{{ formfield player.cq3 }}
+
+{% if show_solutions and 'cq3' in wrong_fields %}
+<div class="explanation">
+Правильный ответ: все игроки получают выплату, независимо от того,
+внесли они вклад или нет.
+</div>
+{% endif %}
+
+</div>
+
+<div class="{% if attempts > 0 %}{% if 'cq4' in correct_fields %}correct-answer{% elif 'cq4' in wrong_fields %}wrong-answer{% endif %}{% endif %}">
+<p><b>4. Если вы внесли вклад и число вкладов равно {{ threshold }}, какой ваш доход? (в очках, учитывая изначальную сумму в 4 очка)</b></p>
+{{ formfield player.cq4 }}
+
+{% if show_solutions and 'cq4' in wrong_fields %}
+<div class="explanation">
+Доход = {{ endowment }} − {{ cost }} + {{ benefit }}. <br>
+
+{{ endowment }} - начальная сумма <br>
+{{ cost }} - стоимость вклада <br>
+{{ benefit }} - доход каждого участника в случае достижения порога
+</div>
+{% endif %}
+
+</div>
+
+<div class="{% if attempts > 0 %}{% if 'cq5' in correct_fields %}correct-answer{% elif 'cq5' in wrong_fields %}wrong-answer{% endif %}{% endif %}">
+<p><b>5. Если вы не внесли вклад и число вкладов равно {{ threshold_plus_1 }}, какой ваш доход? (в очках, учитывая изначальную сумму в 4 очка)</b></p>
+{{ formfield player.cq5 }}
+
+{% if show_solutions and 'cq5' in wrong_fields %}
+<div class="explanation">
+Доход = {{ endowment }} + {{ benefit }}. <br>
+{{ endowment }} - начальная сумма
+{{ benefit }} - доход каждого участника в случае достижения порога
+</div>
+{% endif %}
+
+</div>
+
+<div class="{% if attempts > 0 %}{% if 'cq6' in correct_fields %}correct-answer{% elif 'cq6' in wrong_fields %}wrong-answer{% endif %}{% endif %}">
+<p><b>6. Если вы внесли вклад и число вкладов равно {{ threshold_minus_1 }}, какой ваш доход? (в очках, учитывая изначальную сумму в 4 очка)</b></p>
+{{ formfield player.cq6 }}
+
+{% if show_solutions and 'cq6' in wrong_fields %}
+<div class="explanation">
+Порог не достигнут, поэтому выплата не начисляется.   <br>
+Доход = {{ endowment }} − {{ cost }}. <br>
+{{ endowment }} - начальная сумма <br>
+{{ cost }} - стоимость вклада
+</div>
+{% endif %}
+
+</div>
+
+<div class="{% if attempts > 0 %}{% if 'cq7' in correct_fields %}correct-answer{% elif 'cq7' in wrong_fields %}wrong-answer{% endif %}{% endif %}">
+<p><b>7. Как определяется ваша итоговая выплата?</b></p>
+{{ formfield player.cq7 }}
+
+{% if show_solutions and 'cq7' in wrong_fields %}
+<div class="explanation">
+После эксперимента случайно выбирается один раунд,
+и выплата рассчитывается по нему.
+</div>
+{% endif %}
+</div>
+
+<div class="{% if attempts > 0 %}{% if 'cq8' in correct_fields %}correct-answer{% elif 'cq8' in wrong_fields %}wrong-answer{% endif %}{% endif %}">
+<p><b>8. Какую информацию вы получаете после каждого раунда?</b></p>
+{{ formfield player.cq8 }}
+
+{% if show_solutions and 'cq8' in wrong_fields %}
+<div class="explanation">
+{% if treatment == "AggregateInfo" %}
+После каждого раунда показывается число вкладчиков и информация о том,
+достигнут ли порог.
+{% else %}
+После каждого раунда показывается только информация о том,
+достигнут ли порог.
+{% endif %}
+</div>
+{% endif %}
+</div>
+
+<hr>
+
+{{ next_button }}
+
+<script>
+function toggleInstructions(){
+  let x = document.getElementById("instructions");
+  x.style.display = (x.style.display === "none") ? "block" : "none";
+}
+</script>
+
+{{ endblock }}

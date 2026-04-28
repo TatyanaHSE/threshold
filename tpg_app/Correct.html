@@ -1,0 +1,7 @@
+{% block title %} Проверка понимания условий эксперимента пройдена. {% endblock %} {% block content %} {% if player.cq_attempts < 3%}
+Вы ответили верно на все вопросы!
+
+{% endif %}
+Для перехода к игре нажмите "Далее".
+
+{{ next_button }} {% endblock %}

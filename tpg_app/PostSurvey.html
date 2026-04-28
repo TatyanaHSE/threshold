@@ -1,0 +1,19 @@
+{{ block title }}
+Пожалуйста, ответьте на несколько вопросов (1 из 4):
+{{ endblock }}
+
+{{ block content }}
+{{ formfield player.understand }}
+{{ formfield player.moral_wrong }}
+{{ formfield player.guilt }}
+{{ formfield player.disapproval }}
+{{ formfield player.strategy_open}}
+{{ formfield player.strategy_change}}
+{{ formfield player.ecolog_valid_me}}
+{{ formfield player.ecolog_valid_others}}
+{{ formfield player.lab_experience}}
+{{ formfield player.know_many}}
+
+{{ next_button }}
+
+{{ endblock }}

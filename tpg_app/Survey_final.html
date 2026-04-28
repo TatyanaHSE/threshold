@@ -1,0 +1,22 @@
+{{ block title }}
+Пожалуйста, ответьте на следующие вопросы (4 из 4)
+{{ endblock }}
+
+{{ block content }}
+<p></p>
+
+    <!-- This is how you insert the picture -->
+    <img src="{% static 'income.jpg' %}" alt="Description" style="max-width: 100%; height: auto;">
+
+    {{ formfield player.income_pic }}
+    {{ formfield player.year_of_birth }}
+    {{ formfield player.gender }}
+    {{ formfield player.field_of_study }}
+    {{ formfield player.educ_level }}
+    {{ formfield player.elder_sibling }}
+    {{ formfield player.younger_sibling }}
+    {{ formfield player.income }}
+
+    {{ next_button }}
+
+{{ endblock }}

@@ -1,0 +1,19 @@
+{{ block title }}
+Пожалуйста, ответьте на следующие вопросы (3 из 4) {{ endblock }}
+
+{{ block content }}
+
+    {{ formfield player.satis }}
+    {{ formfield player.happy }}
+    {{ formfield player.happy_relative }}
+    {{ formfield player.risk_attitude }}
+    {{ formfield player.city_size }}
+    {{ formfield player.religion }}
+    {{ formfield player.religion_other }}
+    {{ formfield player.religion_service }}
+    {{ formfield player.help_others }}
+    {{ formfield player.general_trust }}
+
+{{ next_button }}
+
+{{ endblock }}

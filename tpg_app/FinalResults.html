@@ -1,0 +1,22 @@
+{{ block title }}
+Итог
+{{ endblock }}
+
+{{ block content }}
+
+<p><b>Выплата за случайный раунд:</b> {{ paying_payoff_rubles }} {{ currency_name }}</p>
+
+<p><b>Выплата за прогноз:</b> {{ belief_bonus_rubles }} {{ currency_name }}</p>
+
+{% if treatment == "NoInfo" %}
+  <p><b>Результат вашего прогноза (раунд 1):</b>
+    {% if belief_correct %}угадали{% else %}не угадали{% endif %}
+  </p>
+  <p><b>Фактическое число вкладов в раунде 1:</b> {{ belief_total_contrib_round1 }}</p>
+{% endif %}
+
+<p><b>Ваш итоговый выигрыш:</b> {{ final_payoff_rubles }} {{ currency_name }}</p>
+
+{{ next_button }}
+
+{{ endblock }}
